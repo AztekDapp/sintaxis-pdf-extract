@@ -1,0 +1,16 @@
+[package]
+name = "sintaxis-pdf-extract-core"
+description = "Extract per-page text and native embedded images from PDF bytes (no filesystem, wasm-ready)."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+lopdf.workspace = true
+png.workspace = true
+serde.workspace = true
+
+[dev-dependencies]
+lopdf.workspace = true

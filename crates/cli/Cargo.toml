@@ -1,0 +1,20 @@
+[package]
+name = "sintaxis-pdf-extract"
+description = "CLI: extract per-page text and native embedded images from large PDFs into a manifest and image files."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[[bin]]
+name = "sintaxis-pdf-extract"
+path = "src/main.rs"
+
+[dependencies]
+sintaxis-pdf-extract-core.workspace = true
+serde_json.workspace = true
+
+[dev-dependencies]
+lopdf.workspace = true
+serde_json.workspace = true
