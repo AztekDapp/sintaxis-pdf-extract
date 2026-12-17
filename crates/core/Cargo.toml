@@ -6,6 +6,10 @@ edition.workspace = true
 rust-version.workspace = true
 license.workspace = true
 repository.workspace = true
+homepage.workspace = true
+readme = "../../README.md"
+keywords = ["pdf", "extract", "images", "text", "wasm"]
+categories = ["parser-implementations", "multimedia::images", "text-processing", "wasm"]
 
 [dependencies]
 lopdf.workspace = true

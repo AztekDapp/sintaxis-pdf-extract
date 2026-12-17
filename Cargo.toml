@@ -8,6 +8,7 @@ edition = "2024"
 rust-version = "1.88"
 license = "MIT"
 repository = "https://github.com/AztekDapp/sintaxis-pdf-extract"
+homepage = "https://sintaxis.tech"
 
 [workspace.dependencies]
 sintaxis-pdf-extract-core = { path = "crates/core", version = "0.1.0" }
