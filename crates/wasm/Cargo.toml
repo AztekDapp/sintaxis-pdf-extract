@@ -1,0 +1,24 @@
+[package]
+name = "sintaxis-pdf-extract-wasm"
+description = "WebAssembly bindings: extract per-page text and native embedded images from PDF bytes in the browser."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+sintaxis-pdf-extract-core.workspace = true
+# lopdf pulls getrandom 0.4, which only builds for wasm32-unknown-unknown with its `wasm_js`
+# backend; enabling it here keeps the core crate target-agnostic.
+lopdf = { workspace = true, features = ["wasm_js"] }
+js-sys.workspace = true
+serde.workspace = true
+serde-wasm-bindgen.workspace = true
+wasm-bindgen.workspace = true
+
+[dev-dependencies]
+wasm-bindgen-test.workspace = true
